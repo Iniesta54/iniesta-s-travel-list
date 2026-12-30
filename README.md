@@ -4,7 +4,7 @@ A simple and interactive travel packing list application built with React. Desig
 
 ## 🚀 Live Demo
 
-[View Live Application](YOUR_NETLIFY_LINK_HERE)
+[View Live Application](https://iniestas-travel-kit.netlify.app/)
 
 ## 📸 About the Project
 
